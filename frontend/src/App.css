@@ -1,0 +1,194 @@
+
+/* 🌐 GLOBAL */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* 🧠 CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* 🧠 HEADER */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.header p {
+  color: #cbd5f5;
+}
+
+/* 📝 FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.form button {
+  padding: 12px;
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* ⏳ LOADING */
+.loading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+/* 📦 RESULTS GRID */
+.results {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* 💳 CARD */
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🧠 AI CARD */
+.card.ai {
+  border-left: 5px solid #3b82f6;
+}
+
+/* 📚 / 🧪 ITEMS */
+.item {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #334155;
+}
+
+.title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* 🔗 LINKS */
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* 💬 CHAT */
+.chat-history {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+  padding-right: 5px;
+}
+
+.chat {
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 6px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.chat.user {
+  background: #2563eb;
+  text-align: right;
+}
+
+.chat.ai {
+  background: #334155;
+}
+
+/* ✍️ CHAT INPUT */
+.chat-input {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #10b981;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chat-input button:hover {
+  transform: scale(1.05);
+}
+
+/* 🧪 STATUS BADGES */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.completed {
+  background: #16a34a;
+}
+
+.recruiting {
+  background: #2563eb;
+}
+
+.terminated {
+  background: #dc2626;
+}
+
+.available {
+  background: #9333ea;
+}
